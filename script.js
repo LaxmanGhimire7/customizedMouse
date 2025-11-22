@@ -1,9 +1,12 @@
 var main =document.querySelector('#main')
-
+var cursor = document.querySelector('#cursor')
 
 main.addEventListener("mousemove", (dets)=>{
-  console.log(dets.pageX)
+  // console.log(dets)
+cursor.style.left = dets.x + "px"
+cursor.style.top = dets.y + "px"
+
+cursor.style.transform = "translate(-50%, -50%)"
+
 })
 
-window.addEventListener("focus", () => console.log("FOCUSED"));
-window.addEventListener("blur", () => console.log("BLURRED"));

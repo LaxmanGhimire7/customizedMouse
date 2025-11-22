@@ -11,9 +11,18 @@ width: 100%;
 
 
 #main{
-    height: 200px;
-    width: 300px;
-    background-color: #ed4508b1;
+    height: 100%;
+    width: 100%;
+    background-color: #460808;
+    cursor: none;
 }
 
 
+#cursor{
+   position: absolute;  
+}
+
+img{
+    height: 50px;
+   
+}
